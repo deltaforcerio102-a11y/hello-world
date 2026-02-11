@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "A simple hello world HTML page",
   "scripts": {
-    "test": "node --test test-structure.js",
+    "test": "node --test test-structure.js test-html.js",
     "test:html": "html-validate *.html",
     "validate": "html-validate *.html",
     "typecheck": "echo 'No TypeScript in this project - HTML validation serves as typecheck' && exit 0"
