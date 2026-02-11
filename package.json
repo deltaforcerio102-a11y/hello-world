@@ -1,0 +1,16 @@
+{
+  "name": "hello-world",
+  "version": "1.0.0",
+  "description": "A simple hello world HTML page",
+  "scripts": {
+    "test": "node --test test-structure.js",
+    "test:html": "html-validate *.html",
+    "validate": "html-validate *.html"
+  },
+  "keywords": ["html", "hello-world"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "html-validate": "^8.11.1"
+  }
+}
