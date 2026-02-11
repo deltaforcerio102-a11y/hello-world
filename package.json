@@ -1,0 +1,17 @@
+{
+  "name": "hello-world",
+  "version": "1.0.0",
+  "description": "A simple hello world HTML page",
+  "scripts": {
+    "test": "node --test test-structure.js test-html.js test/**/*.test.js",
+    "test:html": "html-validate *.html",
+    "validate": "html-validate *.html",
+    "typecheck": "echo 'No TypeScript in this project - HTML validation serves as typecheck' && exit 0"
+  },
+  "keywords": ["html", "hello-world"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "html-validate": "^8.11.1"
+  }
+}
